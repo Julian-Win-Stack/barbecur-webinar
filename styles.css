@@ -1,0 +1,166 @@
+/* ---------------------------------
+   1. Global reset / base
+---------------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-size: 16px;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+/* Wrapper that holds both sections */
+.body-section {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------------------------------
+   2. Typography
+---------------------------------- */
+
+/* Info section text */
+.info-section p {
+    order: 1;
+    font-size: 0.8rem;
+    border-top: 0.3em solid orange;
+    margin-top: 0;
+    font-weight: 800;
+    color: orange;
+}
+
+.info-section h1 {
+    order: 2;
+    font-size: 4rem;
+    text-align: center;
+    font-weight: 300;
+}
+
+.info-section h2 {
+    order: 3;
+    font-size: 1.5rem;
+    padding-bottom: 0.9em;
+}
+
+/* Register section headings & text */
+.register-form h2 {
+    font-size: 2.1rem;
+    margin: 0;
+}
+
+.register-form h3 {
+    color: orange;
+    font-size: 1.5rem;
+    margin: 0;
+    line-height: 1;
+    padding-bottom: 0.5em;
+}
+
+.register-form p {
+    font-size: 1.3em;
+    text-align: center;
+}
+
+/* Footer note */
+#footer-p {
+    font-size: 1rem;
+    font-weight: 200;
+}
+
+/* Shared uppercase styles */
+.info-section p,
+.info-section h2,
+.register-form h3,
+.register-form button {
+    text-transform: uppercase;
+}
+
+/* ---------------------------------
+   3. Layout & sections
+---------------------------------- */
+
+.info-section {
+    background-image: url("images/1722282926501.webp");
+    background-size: cover;
+    min-height: 250px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2.5em 1em 1em;
+    text-align: center;
+}
+
+/* ---------------------------------
+   4. Form & button styles
+---------------------------------- */
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;
+    min-width: 70%;
+    margin: 0 auto;
+}
+
+/* Inputs */
+.form-input {
+    border: 1px solid black;
+    margin-bottom: 0.8em;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 0.4em;
+    border-radius: 5px;
+}
+
+/* Button */
+.register-form button {
+    border: none;
+    font-weight: 700;
+    font-size: 0.8rem;
+
+    padding: 0.8em 0;
+    border-radius: 5px;
+
+    background: linear-gradient(to right, yellow, orange);
+    cursor: pointer;
+}
+
+.register-form button:hover,
+.register-form button:focus {
+    background: gray;
+}
+
+/* ---------------------------------
+   5. Responsive layout (≥ 576px)
+---------------------------------- */
+
+@media (min-width: 576px) {
+
+    .body-section {
+        flex-direction: row;
+    }
+
+    .info-section,
+    .register-form {
+        width: 50%;
+        min-height: 100vh;
+    }
+}
